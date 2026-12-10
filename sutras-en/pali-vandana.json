@@ -1,0 +1,55 @@
+{
+ "title": "Pāli Daily Chanting",
+ "short": "Pāli Chanting",
+ "source": {
+  "text": "Daily chanting of Theravāda Buddhism: Homage (Vandanā), the Three Refuges (Tisaraṇa), the Five Precepts (Pañcasīla), and the Recollections of the Buddha, Dhamma and Saṅgha",
+  "license": "Original text: public domain (ancient text, stock passages of the Pāli Canon)",
+  "translationLicense": "English translation and commentary: newly made by Sutra Box from its own Korean version (based on an AI draft, still being reviewed and refined)"
+ },
+ "sections": {
+  "pv01": {
+   "heading": "Homage to the Buddha",
+   "plain": "Homage to the Blessed One, the Worthy One, the Perfectly Self-Awakened One. (three times)",
+   "commentary": "In Theravāda Buddhism every chanting begins by reciting this line three times. It gathers the mind on three names of the Buddha: the Blessed One, the Worthy One who deserves offerings, and the one who awakened rightly by himself."
+  },
+  "pv02": {
+   "heading": "The Three Refuges",
+   "plain": "I go to the Buddha for refuge. I go to the Dhamma for refuge. I go to the Saṅgha for refuge. For the second time, and for the third time, I go to the Buddha, the Dhamma and the Saṅgha for refuge.",
+   "commentary": "Taking the three refuges is the first step in becoming a Buddhist. Three times we resolve to take as the support of our life the Awakened One, his teaching, and the community that practices it together."
+  },
+  "pv03": {
+   "heading": "The Five Precepts",
+   "plain": "I undertake the training rule to abstain from taking life. I undertake the training rule to abstain from taking what is not given. I undertake the training rule to abstain from sexual misconduct. I undertake the training rule to abstain from false speech. I undertake the training rule to abstain from intoxicating drinks and drugs that lead to heedlessness.",
+   "commentary": "These are the five precepts kept by lay Buddhists. They are not commands but a vow: 'I take up this training myself (samādiyāmi).' A life that harms neither oneself nor others is the ground of all practice."
+  },
+  "pv04": {
+   "heading": "Recollection of the Buddha",
+   "plain": "Such indeed is the Blessed One: worthy, perfectly self-awakened, accomplished in knowledge and conduct, well-gone, knower of the worlds, unsurpassed, trainer of those who can be tamed, teacher of gods and humans, awakened, blessed.",
+   "commentary": "This passage calls to mind the nine qualities of the Buddha, much like the 'ten epithets of the Tathāgata' in East Asian Buddhism. The suttas say that recollecting the Buddha's qualities one by one fills the mind with joy and dispels fear."
+  },
+  "pv05": {
+   "heading": "Recollection of the Dhamma",
+   "plain": "The Dhamma is well taught by the Blessed One: visible here and now, timeless, inviting one to come and see, leading onward, to be known by the wise each for themselves.",
+   "commentary": "These are the six qualities of the teaching. 'Come and see' (ehipassiko) in particular shows the Buddhist attitude of inviting people to verify the teaching directly rather than demanding belief."
+  },
+  "pv06": {
+   "heading": "Recollection of the Saṅgha",
+   "plain": "The Saṅgha of the Blessed One's disciples practices well, practices straightly, practices the true way, practices properly: the four pairs of persons, the eight kinds of individuals. This Saṅgha of the Blessed One's disciples is worthy of gifts, worthy of hospitality, worthy of offerings, worthy of reverential salutation, the unsurpassed field of merit for the world.",
+   "commentary": "These are the nine qualities of the Saṅgha. 'Four pairs, eight kinds' means those on the path to and those who have reached the four stages of awakening. The Saṅgha is called a 'field of merit' because what is given to it grows greatly, like seed sown in a good field."
+  }
+ },
+ "glossary": {
+  "arahant": {
+   "term": "Arahant",
+   "definition": "A noble one who has ended all defilements and is worthy of offerings. It is also one of the names of the Buddha."
+  },
+  "tisarana": {
+   "term": "Three Refuges",
+   "definition": "Entrusting body and mind to the three jewels: the Buddha, the Dhamma and the Saṅgha. The first step in becoming a Buddhist."
+  },
+  "pancasila": {
+   "term": "Five Precepts",
+   "definition": "The five precepts kept by lay Buddhists: refraining from killing, stealing, sexual misconduct, false speech, and intoxicants that cloud the mind."
+  }
+ }
+}
