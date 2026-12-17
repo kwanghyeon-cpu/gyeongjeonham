@@ -1,0 +1,117 @@
+{
+  "id": "pali-vandana",
+  "order": 54,
+  "added": "2026-12-08",
+  "group": "sutra",
+  "version": "0.1.0-draft",
+  "title": {
+    "hanja": "禮敬",
+    "eumdok": "예경",
+    "ko": "빨리어 예경",
+    "short": "빨리어 예경"
+  },
+  "source": {
+    "text": "남방 불교의 날마다 외우는 예경문 — 예배(Vandanā), 삼귀의(Tisaraṇa), 오계(Pañcasīla), 삼보의 덕(Buddhānussati·Dhammānussati·Saṅghānussati)",
+    "translator": "원문은 빨리어",
+    "license": "원문: 퍼블릭 도메인 (고대 문헌, 빨리 삼장의 정형구)",
+    "translationLicense": "번역·음역·해설: 경전함이 새로 옮김 (AI 초안을 바탕으로 감수를 거쳐 다듬는 중)",
+    "note": "스리랑카·태국·미얀마 등 남방 불교에서 법회와 아침저녁 예불 때 함께 외우는 글. 한문 대신 빨리어 원문을 싣고, 음독 자리에 빨리어 한글 음역을 둔다 (자비경과 같은 표기)."
+  },
+  "reviewChecklist": [
+    {
+      "section": "pv06",
+      "issue": "삼보의 덕 정형구를 빨리 삼장(예: AN 11.12, MN 7)의 문구와 대조",
+      "priority": 2
+    }
+  ],
+  "sections": [
+    {
+      "id": "pv01",
+      "heading": "예배 · 부처님께 절하며",
+      "dailyVerse": false,
+      "hanja": "Namo tassa bhagavato arahato sammāsambuddhassa.\nNamo tassa bhagavato arahato sammāsambuddhassa.\nNamo tassa bhagavato arahato sammāsambuddhassa.",
+      "eumdok": "나모 땃사 바가와또 아라하또 삼마삼붓닷사\n나모 땃사 바가와또 아라하또 삼마삼붓닷사\n나모 땃사 바가와또 아라하또 삼마삼붓닷사",
+      "plain": "세존이시며, 아라한이시며, 바르게 온전히 깨달으신 그분께 귀의합니다. (세 번)",
+      "commentary": "남방 불교의 모든 독송은 이 한 줄을 세 번 외우는 것으로 시작합니다. 부처님을 부르는 세 가지 이름, 곧 복덕을 갖추신 분(세존), 공양받아 마땅한 분(아라한), 스스로 바르게 깨달으신 분(정등각자)에게 마음을 모읍니다.",
+      "terms": [
+        "arahant"
+      ]
+    },
+    {
+      "id": "pv02",
+      "heading": "삼귀의 · 세 가지 귀의",
+      "dailyVerse": false,
+      "hanja": "Buddhaṃ saraṇaṃ gacchāmi.\nDhammaṃ saraṇaṃ gacchāmi.\nSaṅghaṃ saraṇaṃ gacchāmi.\nDutiyampi buddhaṃ saraṇaṃ gacchāmi.\nDutiyampi dhammaṃ saraṇaṃ gacchāmi.\nDutiyampi saṅghaṃ saraṇaṃ gacchāmi.\nTatiyampi buddhaṃ saraṇaṃ gacchāmi.\nTatiyampi dhammaṃ saraṇaṃ gacchāmi.\nTatiyampi saṅghaṃ saraṇaṃ gacchāmi.",
+      "eumdok": "붓당 사라낭 갓차미\n담망 사라낭 갓차미\n상강 사라낭 갓차미\n두띠얌삐 붓당 사라낭 갓차미\n두띠얌삐 담망 사라낭 갓차미\n두띠얌삐 상강 사라낭 갓차미\n따띠얌삐 붓당 사라낭 갓차미\n따띠얌삐 담망 사라낭 갓차미\n따띠얌삐 상강 사라낭 갓차미",
+      "plain": "부처님께 귀의합니다. 가르침에 귀의합니다. 승가에 귀의합니다. 두 번째로도, 세 번째로도 부처님과 가르침과 승가에 귀의합니다.",
+      "commentary": "불자가 되는 첫걸음인 삼귀의입니다. 깨달으신 분(불), 그분의 가르침(법), 그 가르침을 따라 함께 닦는 공동체(승)를 삶의 의지처로 삼겠다는 다짐을 세 번 거듭합니다. 한국 법회의 '거룩한 부처님께 귀의합니다'와 같은 뜻입니다.",
+      "terms": [
+        "tisarana"
+      ]
+    },
+    {
+      "id": "pv03",
+      "heading": "오계 · 다섯 가지 계",
+      "dailyVerse": false,
+      "hanja": "Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi.\nAdinnādānā veramaṇī sikkhāpadaṃ samādiyāmi.\nKāmesu micchācārā veramaṇī sikkhāpadaṃ samādiyāmi.\nMusāvādā veramaṇī sikkhāpadaṃ samādiyāmi.\nSurāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi.",
+      "eumdok": "빠나띠빠따 웨라마니 식카빠당 사마디야미\n아딘나다나 웨라마니 식카빠당 사마디야미\n까메수 밋차짜라 웨라마니 식카빠당 사마디야미\n무사와다 웨라마니 식카빠당 사마디야미\n수라메라야맛자빠마닷타나 웨라마니 식카빠당 사마디야미",
+      "plain": "산 목숨을 해치지 않는 계를 지니겠습니다. 주지 않은 것을 갖지 않는 계를 지니겠습니다. 삿된 음행을 하지 않는 계를 지니겠습니다. 거짓말을 하지 않는 계를 지니겠습니다. 정신을 흐리게 하는 술과 약에 빠지지 않는 계를 지니겠습니다.",
+      "commentary": "재가 불자가 지키는 다섯 가지 계입니다. '하지 말라'는 명령이 아니라 '이 배움의 길을 스스로 받아 지니겠다(사마디야미)'는 다짐의 말로 되어 있습니다. 나와 남을 해치지 않는 삶이 모든 수행의 바탕입니다.",
+      "terms": [
+        "pancasila"
+      ]
+    },
+    {
+      "id": "pv04",
+      "heading": "부처님의 덕 · 붓다눗사띠",
+      "dailyVerse": false,
+      "hanja": "Itipi so bhagavā arahaṃ sammāsambuddho,\nvijjācaraṇasampanno sugato lokavidū,\nanuttaro purisadammasārathi,\nsatthā devamanussānaṃ buddho bhagavāti.",
+      "eumdok": "이띠삐 소 바가와 아라항 삼마삼붓도\n윗자짜라나삼빤노 수가또 로까위두\n아눗따로 뿌리사담마사라티\n삿타 데와마눗사낭 붓도 바가와띠",
+      "plain": "그분 세존께서는 아라한이시며, 바르게 온전히 깨달으신 분이시며, 지혜와 행을 갖추신 분이시며, 잘 가신 분이시며, 세상을 아시는 분이시며, 위없는 분이시며, 사람을 길들이는 분이시며, 신과 인간의 스승이시며, 깨달으신 분이시며, 세존이십니다.",
+      "commentary": "부처님의 아홉 가지 덕을 차례로 떠올리는 글입니다. 한국 불교에서 말하는 '여래 십호(如來十號)'와 거의 같습니다. 부처님의 덕을 하나하나 새기면 마음이 기쁨으로 차고 두려움이 사라진다고 경전은 말합니다.",
+      "terms": [
+        "arahant"
+      ]
+    },
+    {
+      "id": "pv05",
+      "heading": "가르침의 덕 · 담마눗사띠",
+      "dailyVerse": false,
+      "hanja": "Svākkhāto bhagavatā dhammo,\nsandiṭṭhiko akāliko ehipassiko,\nopanayiko paccattaṃ veditabbo viññūhīti.",
+      "eumdok": "스와깍카또 바가와따 담모\n산딧티꼬 아깔리꼬 에히빳시꼬\n오빠나이꼬 빳짯땅 웨디땁보 윈뉴히띠",
+      "plain": "세존께서 잘 설하신 가르침은 지금 여기서 볼 수 있고, 때를 기다리지 않으며, '와서 보라'고 할 만하고, 나를 이끌어 주며, 지혜로운 이가 저마다 스스로 알 수 있는 것입니다.",
+      "commentary": "가르침의 여섯 가지 덕입니다. 특히 '와서 보라(에히빳시꼬)'는 믿으라고 강요하지 않고 직접 확인해 보라고 권하는 불교의 태도를 잘 보여 줍니다.",
+      "terms": []
+    },
+    {
+      "id": "pv06",
+      "heading": "승가의 덕 · 상가눗사띠",
+      "dailyVerse": false,
+      "hanja": "Supaṭipanno bhagavato sāvakasaṅgho,\nujupaṭipanno bhagavato sāvakasaṅgho,\nñāyapaṭipanno bhagavato sāvakasaṅgho,\nsāmīcipaṭipanno bhagavato sāvakasaṅgho,\nyadidaṃ cattāri purisayugāni aṭṭha purisapuggalā,\nesa bhagavato sāvakasaṅgho,\nāhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo,\nanuttaraṃ puññakkhettaṃ lokassāti.",
+      "eumdok": "수빠띠빤노 바가와또 사와까상고\n우주빠띠빤노 바가와또 사와까상고\n냐야빠띠빤노 바가와또 사와까상고\n사미찌빠띠빤노 바가와또 사와까상고\n야디당 짯따리 뿌리사유가니 앗타 뿌리사뿍갈라\n에사 바가와또 사와까상고\n아후네이요 빠후네이요 닥키네이요 안잘리까라니요\n아눗따랑 뿐냑켓땅 로깟사띠",
+      "plain": "세존의 제자들의 승가는 잘 닦아 가고, 곧게 닦아 가고, 바른 길로 닦아 가고, 합당하게 닦아 갑니다. 네 쌍의 사람, 여덟 부류의 성자가 바로 세존의 제자들의 승가이니, 공양받아 마땅하고, 대접받아 마땅하고, 보시받아 마땅하고, 합장 받아 마땅한, 세상의 위없는 복밭입니다.",
+      "commentary": "승가의 아홉 가지 덕입니다. '네 쌍, 여덟 부류'는 깨달음의 네 단계(수다원·사다함·아나함·아라한)에 이르는 길과 그 열매를 얻은 성자들을 말합니다. 승가를 세상의 '복밭'이라 부르는 것은, 그들에게 베푼 공덕이 밭에 뿌린 씨앗처럼 크게 자라기 때문입니다.",
+      "terms": []
+    }
+  ],
+  "glossary": {
+    "arahant": {
+      "term": "아라한",
+      "hanja": "阿羅漢",
+      "sanskrit": "arahant (빨리), arhat",
+      "definition": "번뇌를 모두 끊어 공양받아 마땅한 성자. 부처님을 부르는 이름 가운데 하나이기도 하다."
+    },
+    "tisarana": {
+      "term": "삼귀의",
+      "hanja": "三歸依",
+      "sanskrit": "tisaraṇa (빨리)",
+      "definition": "부처님(불)·가르침(법)·승가(승), 세 가지 보배에 몸과 마음을 맡기는 것. 불자가 되는 첫걸음."
+    },
+    "pancasila": {
+      "term": "오계",
+      "hanja": "五戒",
+      "sanskrit": "pañcasīla (빨리)",
+      "definition": "재가 불자가 지키는 다섯 가지 계: 살생, 도둑질, 삿된 음행, 거짓말, 정신을 흐리는 술과 약을 멀리한다."
+    }
+  }
+}

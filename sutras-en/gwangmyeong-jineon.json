@@ -1,0 +1,27 @@
+{
+ "title": "Mantra of Light",
+ "short": "Mantra of Light",
+ "source": {
+  "text": "Amoghavajra's translation, Mantra of Light of the Great Consecration of Amoghapāśa Vairocana Buddha (Taishō T1002)",
+  "license": "Original text: public domain (ancient text)",
+  "translationLicense": "English explanation and commentary: newly made by Sutra Box from its own Korean version (based on an AI draft, still being reviewed and refined)"
+ },
+ "sections": {
+  "gm01": {
+   "heading": "Mantra of Light",
+   "plain": "A mantra asking that the light of Vairocana Buddha shine on all karmic obstacles and melt them away. Following tradition, it is chanted by its sound and not translated.",
+   "meaning": "Oṃ, unfailing great seal of Vairocana Buddha: jewel and lotus, spread forth your radiant light. Hūṃ",
+   "commentary": "This mantra comes from a scripture translated by the monk Amoghavajra. It is said that chanting it lets the light of Vairocana Buddha shine on the karma we have made, so in Korea it is often chanted for the deceased at the 49th-day memorial rites and other services for the departed. The Korean pronunciation differs slightly from temple to temple, so you may also follow the way your own temple chants it."
+  }
+ },
+ "glossary": {
+  "vairocana": {
+   "term": "Vairocana Buddha",
+   "definition": "The Buddha of light that shines everywhere. As the Dharma body, the Buddha whose body is truth itself, he is honored as the foremost Buddha in the Avataṃsaka Sutra and in esoteric Buddhism."
+  },
+  "mantra": {
+   "term": "Mantra",
+   "definition": "A true word. A short chant holding the vows and virtues of Buddhas and bodhisattvas, recited by its sound without translation. A long one is called a dhāraṇī."
+  }
+ }
+}
